@@ -1,1 +1,1 @@
-{"name":"zapata-ai","version":"2.0.2","private":true,"type":"module","main":"index.js"}
+{"name":"zapata-ai","version":"2.1.3","private":true,"type":"module","main":"index.js","dependencies":{"@vercel/functions":"^3.12.0"}}
